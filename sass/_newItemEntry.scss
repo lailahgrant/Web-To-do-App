@@ -1,0 +1,27 @@
+.newItemEntry {
+    position: sticky;
+    top: 0;
+    margin-bottom: 1rem;
+    padding: .75rem;
+
+    //nested styles
+    form {
+        display: flex;
+        justify-content: space-between;
+
+        //put the label off but will still be read by screen-readers
+        label {
+            position: absolute;
+            left: -10000px;
+        }
+
+        input[type="text"] {
+            width: 80%;
+            font-size: 1.25rem;
+            border: 2px solid $textbox-bordercolor;
+            border-radius: 7px;
+            padding: .75rem;
+            outline: none;
+        }
+    }
+}
